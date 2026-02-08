@@ -1,0 +1,9 @@
+.env
+*.class
+build/
+.gradle/
+*.jar
+*.log
+.idea/
+*.iml
+.DS_Store
